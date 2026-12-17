@@ -1,0 +1,3769 @@
+[
+ {
+  "file": "2026_australian_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 1,
+  "event": "Australian Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Australia",
+  "location": "Melbourne",
+  "date": "2026-03-06 01:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "HAM",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 80.267,
+    "lap": 30
+   },
+   "rain": false,
+   "track_temp": [
+    32.4,
+    38.0
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_australian_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 1,
+  "event": "Australian Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Australia",
+  "location": "Melbourne",
+  "date": "2026-03-06 05:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "PIA",
+    "ANT",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "PIA",
+    "time": 79.729,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    31.2,
+    36.3
+   ],
+   "radios": 1
+  }
+ },
+ {
+  "file": "2026_australian_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 1,
+  "event": "Australian Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Australia",
+  "location": "Melbourne",
+  "date": "2026-03-07 01:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "HAM",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 79.053,
+    "lap": 20
+   },
+   "rain": false,
+   "track_temp": [
+    33.5,
+    40.4
+   ],
+   "radios": 1
+  }
+ },
+ {
+  "file": "2026_australian_grand_prix_q.json",
+  "year": 2026,
+  "round": 1,
+  "event": "Australian Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Australia",
+  "location": "Melbourne",
+  "date": "2026-03-07 05:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 78.518,
+    "lap": 21
+   },
+   "rain": false,
+   "track_temp": [
+    31.1,
+    37.8
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_australian_grand_prix_r.json",
+  "year": 2026,
+  "round": 1,
+  "event": "Australian Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Australia",
+  "location": "Melbourne",
+  "date": "2026-03-08 04:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 82.091,
+    "lap": 43
+   },
+   "mover": {
+    "abbr": "VER",
+    "from": 20.0,
+    "to": 6.0
+   },
+   "best_stop": {
+    "abbr": "RUS",
+    "time": 2.3
+   },
+   "stops": 32,
+   "sc": 0,
+   "vsc": 3,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    33.3,
+    39.1
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_chinese_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 2,
+  "event": "Chinese Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "China",
+  "location": "Shanghai",
+  "date": "2026-03-13 03:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 92.741,
+    "lap": 23
+   },
+   "rain": false,
+   "track_temp": [
+    10.9,
+    27.7
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_chinese_grand_prix_q.json",
+  "year": 2026,
+  "round": 2,
+  "event": "Chinese Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "China",
+  "location": "Shanghai",
+  "date": "2026-03-14 07:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 92.064,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    29.3,
+    32.5
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_chinese_grand_prix_r.json",
+  "year": 2026,
+  "round": 2,
+  "event": "Chinese Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "China",
+  "location": "Shanghai",
+  "date": "2026-03-15 07:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 95.275,
+    "lap": 52
+   },
+   "mover": {
+    "abbr": "SAI",
+    "from": 17.0,
+    "to": 9.0
+   },
+   "best_stop": {
+    "abbr": "HAM",
+    "time": 2.4
+   },
+   "stops": 19,
+   "sc": 1,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    19.7,
+    27.6
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_chinese_grand_prix_s.json",
+  "year": 2026,
+  "round": 2,
+  "event": "Chinese Grand Prix",
+  "session": "Sprint",
+  "code": "S",
+  "country": "China",
+  "location": "Shanghai",
+  "date": "2026-03-14 03:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 94.753,
+    "lap": 18
+   },
+   "mover": {
+    "abbr": "LAW",
+    "from": 13.0,
+    "to": 7.0
+   },
+   "best_stop": {
+    "abbr": "NOR",
+    "time": 2.4
+   },
+   "stops": 12,
+   "sc": 1,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    12.2,
+    22.7
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_chinese_grand_prix_sq.json",
+  "year": 2026,
+  "round": 2,
+  "event": "Chinese Grand Prix",
+  "session": "Sprint Qualifying",
+  "code": "SQ",
+  "country": "China",
+  "location": "Shanghai",
+  "date": "2026-03-13 07:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 91.52,
+    "lap": 10
+   },
+   "rain": false,
+   "track_temp": [
+    25.3,
+    30.9
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_japanese_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 3,
+  "event": "Japanese Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Japan",
+  "location": "Suzuka",
+  "date": "2026-03-27 02:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 91.666,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    31.8,
+    39.1
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_japanese_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 3,
+  "event": "Japanese Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Japan",
+  "location": "Suzuka",
+  "date": "2026-03-27 06:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "PIA",
+    "ANT",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "PIA",
+    "time": 90.133,
+    "lap": 9
+   },
+   "rain": false,
+   "track_temp": [
+    23.6,
+    35.0
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_japanese_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 3,
+  "event": "Japanese Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Japan",
+  "location": "Suzuka",
+  "date": "2026-03-28 02:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 89.362,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    34.1,
+    39.0
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_japanese_grand_prix_q.json",
+  "year": 2026,
+  "round": 3,
+  "event": "Japanese Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Japan",
+  "location": "Suzuka",
+  "date": "2026-03-28 06:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 88.778,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    26.1,
+    32.7
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_japanese_grand_prix_r.json",
+  "year": 2026,
+  "round": 3,
+  "event": "Japanese Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Japan",
+  "location": "Suzuka",
+  "date": "2026-03-29 05:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "PIA",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 92.432,
+    "lap": 49
+   },
+   "mover": {
+    "abbr": "LAW",
+    "from": 14.0,
+    "to": 9.0
+   },
+   "best_stop": {
+    "abbr": "HAM",
+    "time": 2.0
+   },
+   "stops": 29,
+   "sc": 1,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    29.2,
+    38.3
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_miami_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 4,
+  "event": "Miami Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "United States",
+  "location": "Miami Gardens",
+  "date": "2026-05-01 16:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "VER",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 89.31,
+    "lap": 36
+   },
+   "rain": false,
+   "track_temp": [
+    46.1,
+    58.0
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_miami_grand_prix_q.json",
+  "year": 2026,
+  "round": 4,
+  "event": "Miami Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "United States",
+  "location": "Miami Gardens",
+  "date": "2026-05-02 20:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 87.798,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    49.3,
+    54.2
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_miami_grand_prix_r.json",
+  "year": 2026,
+  "round": 4,
+  "event": "Miami Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "United States",
+  "location": "Miami Gardens",
+  "date": "2026-05-03 17:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "NOR",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 91.869,
+    "lap": 35
+   },
+   "mover": {
+    "abbr": "BOR",
+    "from": 21.0,
+    "to": 12.0
+   },
+   "best_stop": {
+    "abbr": "ANT",
+    "time": 2.2
+   },
+   "stops": 22,
+   "sc": 1,
+   "vsc": 0,
+   "red": 0,
+   "rain": true,
+   "track_temp": [
+    33.5,
+    42.3
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_miami_grand_prix_s.json",
+  "year": 2026,
+  "round": 4,
+  "event": "Miami Grand Prix",
+  "session": "Sprint",
+  "code": "S",
+  "country": "United States",
+  "location": "Miami Gardens",
+  "date": "2026-05-02 16:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "PIA",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 91.885,
+    "lap": 10
+   },
+   "mover": {
+    "abbr": "OCO",
+    "from": 16.0,
+    "to": 11.0
+   },
+   "best_stop": {
+    "abbr": "ALB",
+    "time": 20.6
+   },
+   "stops": 1,
+   "sc": 0,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    44.1,
+    53.4
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_miami_grand_prix_sq.json",
+  "year": 2026,
+  "round": 4,
+  "event": "Miami Grand Prix",
+  "session": "Sprint Qualifying",
+  "code": "SQ",
+  "country": "United States",
+  "location": "Miami Gardens",
+  "date": "2026-05-01 20:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "ANT",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 87.869,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    49.1,
+    54.8
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_canadian_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 5,
+  "event": "Canadian Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Canada",
+  "location": "Montr\u00e9al",
+  "date": "2026-05-22 16:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 73.402,
+    "lap": 26
+   },
+   "rain": false,
+   "track_temp": [
+    36.5,
+    42.1
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_canadian_grand_prix_q.json",
+  "year": 2026,
+  "round": 5,
+  "event": "Canadian Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Canada",
+  "location": "Montr\u00e9al",
+  "date": "2026-05-23 20:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 72.578,
+    "lap": 23
+   },
+   "rain": true,
+   "track_temp": [
+    29.8,
+    31.7
+   ],
+   "radios": 19
+  }
+ },
+ {
+  "file": "2026_canadian_grand_prix_r.json",
+  "year": 2026,
+  "round": 5,
+  "event": "Canadian Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Canada",
+  "location": "Montr\u00e9al",
+  "date": "2026-05-24 20:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "HAM",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 74.21,
+    "lap": 68
+   },
+   "mover": {
+    "abbr": "STR",
+    "from": 22.0,
+    "to": 15.0
+   },
+   "best_stop": {
+    "abbr": "NOR",
+    "time": 2.2
+   },
+   "stops": 34,
+   "sc": 0,
+   "vsc": 3,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    16.3,
+    19.1
+   ],
+   "radios": 34
+  }
+ },
+ {
+  "file": "2026_canadian_grand_prix_s.json",
+  "year": 2026,
+  "round": 5,
+  "event": "Canadian Grand Prix",
+  "session": "Sprint",
+  "code": "S",
+  "country": "Canada",
+  "location": "Montr\u00e9al",
+  "date": "2026-05-23 16:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "NOR",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 74.38,
+    "lap": 11
+   },
+   "mover": {
+    "abbr": "LAW",
+    "from": 18.0,
+    "to": 11.0
+   },
+   "best_stop": {
+    "abbr": "HAD",
+    "time": 2.4
+   },
+   "stops": 6,
+   "sc": 0,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    29.3,
+    33.2
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_canadian_grand_prix_sq.json",
+  "year": 2026,
+  "round": 5,
+  "event": "Canadian Grand Prix",
+  "session": "Sprint Qualifying",
+  "code": "SQ",
+  "country": "Canada",
+  "location": "Montr\u00e9al",
+  "date": "2026-05-22 20:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 72.965,
+    "lap": 18
+   },
+   "rain": false,
+   "track_temp": [
+    39.6,
+    42.4
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_monaco_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 6,
+  "event": "Monaco Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Monaco",
+  "location": "Monte Carlo",
+  "date": "2026-06-05 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "HAM",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 73.978,
+    "lap": 25
+   },
+   "rain": true,
+   "track_temp": [
+    28.6,
+    40.2
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_monaco_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 6,
+  "event": "Monaco Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Monaco",
+  "location": "Monte Carlo",
+  "date": "2026-06-05 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "LEC",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 73.026,
+    "lap": 22
+   },
+   "rain": true,
+   "track_temp": [
+    28.1,
+    32.2
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_monaco_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 6,
+  "event": "Monaco Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Monaco",
+  "location": "Monte Carlo",
+  "date": "2026-06-06 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 72.72,
+    "lap": 15
+   },
+   "rain": true,
+   "track_temp": [
+    27.6,
+    32.6
+   ],
+   "radios": 22
+  }
+ },
+ {
+  "file": "2026_monaco_grand_prix_q.json",
+  "year": 2026,
+  "round": 6,
+  "event": "Monaco Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Monaco",
+  "location": "Monte Carlo",
+  "date": "2026-06-06 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 72.051,
+    "lap": 27
+   },
+   "rain": false,
+   "track_temp": [
+    32.3,
+    47.4
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_monaco_grand_prix_r.json",
+  "year": 2026,
+  "round": 6,
+  "event": "Monaco Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Monaco",
+  "location": "Monte Carlo",
+  "date": "2026-06-07 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "HAM",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 73.481,
+    "lap": 76
+   },
+   "mover": {
+    "abbr": "ALO",
+    "from": 21.0,
+    "to": 10.0
+   },
+   "best_stop": {
+    "abbr": "HAM",
+    "time": 2.1
+   },
+   "stops": 86,
+   "sc": 3,
+   "vsc": 0,
+   "red": 1,
+   "rain": false,
+   "track_temp": [
+    28.1,
+    46.0
+   ],
+   "radios": 36
+  }
+ },
+ {
+  "file": "2026_barcelona_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 7,
+  "event": "Barcelona Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Spain",
+  "location": "Barcelona",
+  "date": "2026-06-12 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "PIA",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 76.363,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    46.6,
+    50.3
+   ],
+   "radios": 6
+  }
+ },
+ {
+  "file": "2026_barcelona_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 7,
+  "event": "Barcelona Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Spain",
+  "location": "Barcelona",
+  "date": "2026-06-12 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "RUS",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 75.426,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    44.3,
+    50.0
+   ],
+   "radios": 6
+  }
+ },
+ {
+  "file": "2026_barcelona_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 7,
+  "event": "Barcelona Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Spain",
+  "location": "Barcelona",
+  "date": "2026-06-13 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "PIA",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 75.679,
+    "lap": 7
+   },
+   "rain": false,
+   "track_temp": [
+    45.7,
+    50.1
+   ],
+   "radios": 8
+  }
+ },
+ {
+  "file": "2026_barcelona_grand_prix_q.json",
+  "year": 2026,
+  "round": 7,
+  "event": "Barcelona Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Spain",
+  "location": "Barcelona",
+  "date": "2026-06-13 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "HAM",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 74.679,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    48.1,
+    51.9
+   ],
+   "radios": 8
+  }
+ },
+ {
+  "file": "2026_barcelona_grand_prix_r.json",
+  "year": 2026,
+  "round": 7,
+  "event": "Barcelona Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Spain",
+  "location": "Barcelona",
+  "date": "2026-06-14 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "RUS",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 80.122,
+    "lap": 44
+   },
+   "mover": {
+    "abbr": "GAS",
+    "from": 14.0,
+    "to": 7.0
+   },
+   "best_stop": {
+    "abbr": "ALB",
+    "time": 2.1
+   },
+   "stops": 48,
+   "sc": 0,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    48.4,
+    52.3
+   ],
+   "radios": 40
+  }
+ },
+ {
+  "file": "2026_austrian_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 8,
+  "event": "Austrian Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Austria",
+  "location": "Spielberg",
+  "date": "2026-06-26 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 67.796,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    48.2,
+    51.4
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_austrian_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 8,
+  "event": "Austrian Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Austria",
+  "location": "Spielberg",
+  "date": "2026-06-26 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "PIA",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 67.014,
+    "lap": 18
+   },
+   "rain": false,
+   "track_temp": [
+    44.4,
+    49.8
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_austrian_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 8,
+  "event": "Austrian Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Austria",
+  "location": "Spielberg",
+  "date": "2026-06-27 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 67.096,
+    "lap": 15
+   },
+   "rain": false,
+   "track_temp": [
+    48.7,
+    53.0
+   ],
+   "radios": 12
+  }
+ },
+ {
+  "file": "2026_austrian_grand_prix_q.json",
+  "year": 2026,
+  "round": 8,
+  "event": "Austrian Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Austria",
+  "location": "Spielberg",
+  "date": "2026-06-27 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 66.113,
+    "lap": 19
+   },
+   "rain": false,
+   "track_temp": [
+    50.7,
+    53.5
+   ],
+   "radios": 12
+  }
+ },
+ {
+  "file": "2026_austrian_grand_prix_r.json",
+  "year": 2026,
+  "round": 8,
+  "event": "Austrian Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Austria",
+  "location": "Spielberg",
+  "date": "2026-06-28 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "VER",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 70.374,
+    "lap": 59
+   },
+   "mover": {
+    "abbr": "VER",
+    "from": 5.0,
+    "to": 2.0
+   },
+   "best_stop": {
+    "abbr": "LEC",
+    "time": 2.1
+   },
+   "stops": 41,
+   "sc": 0,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    42.6,
+    53.3
+   ],
+   "radios": 23
+  }
+ },
+ {
+  "file": "2026_british_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 9,
+  "event": "British Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "United Kingdom",
+  "location": "Silverstone",
+  "date": "2026-07-03 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "ANT",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 89.26,
+    "lap": 25
+   },
+   "rain": false,
+   "track_temp": [
+    38.0,
+    43.2
+   ],
+   "radios": 9
+  }
+ },
+ {
+  "file": "2026_british_grand_prix_q.json",
+  "year": 2026,
+  "round": 9,
+  "event": "British Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "United Kingdom",
+  "location": "Silverstone",
+  "date": "2026-07-04 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 88.111,
+    "lap": 18
+   },
+   "rain": false,
+   "track_temp": [
+    38.2,
+    44.4
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_british_grand_prix_r.json",
+  "year": 2026,
+  "round": 9,
+  "event": "British Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "United Kingdom",
+  "location": "Silverstone",
+  "date": "2026-07-05 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "RUS",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 91.777,
+    "lap": 37
+   },
+   "mover": {
+    "abbr": "COL",
+    "from": 19.0,
+    "to": 9.0
+   },
+   "best_stop": {
+    "abbr": "NOR",
+    "time": 2.3
+   },
+   "stops": 51,
+   "sc": 1,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    37.5,
+    43.8
+   ],
+   "radios": 20
+  }
+ },
+ {
+  "file": "2026_british_grand_prix_s.json",
+  "year": 2026,
+  "round": 9,
+  "event": "British Grand Prix",
+  "session": "Sprint",
+  "code": "S",
+  "country": "United Kingdom",
+  "location": "Silverstone",
+  "date": "2026-07-04 11:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "HAM",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 91.607,
+    "lap": 17
+   },
+   "mover": {
+    "abbr": "ALB",
+    "from": 22.0,
+    "to": 18.0
+   },
+   "best_stop": {
+    "abbr": "STR",
+    "time": 4.4
+   },
+   "stops": 2,
+   "sc": 0,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    31.8,
+    40.8
+   ],
+   "radios": 5
+  }
+ },
+ {
+  "file": "2026_british_grand_prix_sq.json",
+  "year": 2026,
+  "round": 9,
+  "event": "British Grand Prix",
+  "session": "Sprint Qualifying",
+  "code": "SQ",
+  "country": "United Kingdom",
+  "location": "Silverstone",
+  "date": "2026-07-03 15:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "ANT",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 88.376,
+    "lap": 13
+   },
+   "rain": false,
+   "track_temp": [
+    39.3,
+    43.6
+   ],
+   "radios": 7
+  }
+ },
+ {
+  "file": "2026_belgian_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 10,
+  "event": "Belgian Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Belgium",
+  "location": "Spa-Francorchamps",
+  "date": "2026-07-17 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "HAM",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 107.07,
+    "lap": 9
+   },
+   "rain": false,
+   "track_temp": [
+    34.4,
+    43.2
+   ],
+   "radios": 4
+  }
+ },
+ {
+  "file": "2026_belgian_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 10,
+  "event": "Belgian Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Belgium",
+  "location": "Spa-Francorchamps",
+  "date": "2026-07-17 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "NOR",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 105.944,
+    "lap": 7
+   },
+   "rain": false,
+   "track_temp": [
+    30.3,
+    36.2
+   ],
+   "radios": 4
+  }
+ },
+ {
+  "file": "2026_belgian_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 10,
+  "event": "Belgian Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Belgium",
+  "location": "Spa-Francorchamps",
+  "date": "2026-07-18 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "NOR",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 105.99,
+    "lap": 2
+   },
+   "rain": false,
+   "track_temp": [
+    31.6,
+    37.1
+   ],
+   "radios": 10
+  }
+ },
+ {
+  "file": "2026_belgian_grand_prix_q.json",
+  "year": 2026,
+  "round": 10,
+  "event": "Belgian Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Belgium",
+  "location": "Spa-Francorchamps",
+  "date": "2026-07-18 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 104.361,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    33.7,
+    39.3
+   ],
+   "radios": 5
+  }
+ },
+ {
+  "file": "2026_belgian_grand_prix_r.json",
+  "year": 2026,
+  "round": 10,
+  "event": "Belgian Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Belgium",
+  "location": "Spa-Francorchamps",
+  "date": "2026-07-19 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "LEC",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 108.89,
+    "lap": 44
+   },
+   "mover": {
+    "abbr": "HAD",
+    "from": 21.0,
+    "to": 6.0
+   },
+   "best_stop": {
+    "abbr": "LEC",
+    "time": 2.3
+   },
+   "stops": 28,
+   "sc": 1,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    26.1,
+    37.0
+   ],
+   "radios": 30
+  }
+ },
+ {
+  "file": "2026_hungarian_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 11,
+  "event": "Hungarian Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Hungary",
+  "location": "Budapest",
+  "date": "2026-07-24 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "VER",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 79.075,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    37.8,
+    47.0
+   ],
+   "radios": 15
+  }
+ },
+ {
+  "file": "2026_hungarian_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 11,
+  "event": "Hungarian Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Hungary",
+  "location": "Budapest",
+  "date": "2026-07-24 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "LEC",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 78.729,
+    "lap": 15
+   },
+   "rain": false,
+   "track_temp": [
+    27.7,
+    33.7
+   ],
+   "radios": 7
+  }
+ },
+ {
+  "file": "2026_hungarian_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 11,
+  "event": "Hungarian Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Hungary",
+  "location": "Budapest",
+  "date": "2026-07-25 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "HAM",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 77.939,
+    "lap": 16
+   },
+   "rain": false,
+   "track_temp": [
+    48.8,
+    54.5
+   ],
+   "radios": 7
+  }
+ },
+ {
+  "file": "2026_hungarian_grand_prix_q.json",
+  "year": 2026,
+  "round": 11,
+  "event": "Hungarian Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Hungary",
+  "location": "Budapest",
+  "date": "2026-07-25 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "HAM",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 77.207,
+    "lap": 15
+   },
+   "rain": false,
+   "track_temp": [
+    42.0,
+    50.5
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_hungarian_grand_prix_r.json",
+  "year": 2026,
+  "round": 11,
+  "event": "Hungarian Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Hungary",
+  "location": "Budapest",
+  "date": "2026-07-26 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "VER",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 82.0,
+    "lap": 58
+   },
+   "mover": {
+    "abbr": "STR",
+    "from": 20.0,
+    "to": 13.0
+   },
+   "best_stop": {
+    "abbr": "STR",
+    "time": 2.1
+   },
+   "stops": 45,
+   "sc": 0,
+   "vsc": 1,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    44.2,
+    53.2
+   ],
+   "radios": 37
+  }
+ },
+ {
+  "file": "2026_dutch_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 12,
+  "event": "Dutch Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Netherlands",
+  "location": "Zandvoort",
+  "date": "2026-08-21 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "NOR",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 72.949,
+    "lap": 31
+   },
+   "rain": true,
+   "track_temp": [
+    22.7,
+    30.7
+   ],
+   "radios": 8
+  }
+ },
+ {
+  "file": "2026_dutch_grand_prix_q.json",
+  "year": 2026,
+  "round": 12,
+  "event": "Dutch Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Netherlands",
+  "location": "Zandvoort",
+  "date": "2026-08-22 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "RUS",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 71.163,
+    "lap": 20
+   },
+   "rain": true,
+   "track_temp": [
+    29.7,
+    35.9
+   ],
+   "radios": 8
+  }
+ },
+ {
+  "file": "2026_dutch_grand_prix_r.json",
+  "year": 2026,
+  "round": 12,
+  "event": "Dutch Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Netherlands",
+  "location": "Zandvoort",
+  "date": "2026-08-23 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "ANT",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 74.23,
+    "lap": 60
+   },
+   "mover": {
+    "abbr": "ALO",
+    "from": 18.0,
+    "to": 9.0
+   },
+   "best_stop": {
+    "abbr": "STR",
+    "time": 2.2
+   },
+   "stops": 64,
+   "sc": 0,
+   "vsc": 2,
+   "red": 1,
+   "rain": true,
+   "track_temp": [
+    25.8,
+    38.2
+   ],
+   "radios": 32
+  }
+ },
+ {
+  "file": "2026_dutch_grand_prix_s.json",
+  "year": 2026,
+  "round": 12,
+  "event": "Dutch Grand Prix",
+  "session": "Sprint",
+  "code": "S",
+  "country": "Netherlands",
+  "location": "Zandvoort",
+  "date": "2026-08-22 10:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "LEC",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 74.881,
+    "lap": 5
+   },
+   "mover": {
+    "abbr": "ALO",
+    "from": 22.0,
+    "to": 18.0
+   },
+   "best_stop": {
+    "abbr": "SAI",
+    "time": 8.4
+   },
+   "stops": 2,
+   "sc": 0,
+   "vsc": 0,
+   "red": 0,
+   "rain": true,
+   "track_temp": [
+    22.4,
+    30.0
+   ],
+   "radios": 6
+  }
+ },
+ {
+  "file": "2026_dutch_grand_prix_sq.json",
+  "year": 2026,
+  "round": 12,
+  "event": "Dutch Grand Prix",
+  "session": "Sprint Qualifying",
+  "code": "SQ",
+  "country": "Netherlands",
+  "location": "Zandvoort",
+  "date": "2026-08-21 14:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "NOR",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 71.567,
+    "lap": 16
+   },
+   "rain": true,
+   "track_temp": [
+    30.0,
+    36.5
+   ],
+   "radios": 14
+  }
+ },
+ {
+  "file": "2026_italian_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 13,
+  "event": "Italian Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Italy",
+  "location": "Monza",
+  "date": "2026-09-04 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "HAM",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 83.008,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    47.1,
+    53.8
+   ],
+   "radios": 7
+  }
+ },
+ {
+  "file": "2026_italian_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 13,
+  "event": "Italian Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Italy",
+  "location": "Monza",
+  "date": "2026-09-04 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "LEC",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 82.559,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    51.8,
+    57.5
+   ],
+   "radios": 9
+  }
+ },
+ {
+  "file": "2026_italian_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 13,
+  "event": "Italian Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Italy",
+  "location": "Monza",
+  "date": "2026-09-05 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "HAM",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 82.219,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    48.8,
+    54.0
+   ],
+   "radios": 14
+  }
+ },
+ {
+  "file": "2026_italian_grand_prix_q.json",
+  "year": 2026,
+  "round": 13,
+  "event": "Italian Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Italy",
+  "location": "Monza",
+  "date": "2026-09-05 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "GAS",
+    "RUS",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "GAS",
+    "time": 81.786,
+    "lap": 17
+   },
+   "rain": false,
+   "track_temp": [
+    51.3,
+    56.2
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_italian_grand_prix_r.json",
+  "year": 2026,
+  "round": 13,
+  "event": "Italian Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Italy",
+  "location": "Monza",
+  "date": "2026-09-06 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 83.504,
+    "lap": 53
+   },
+   "mover": {
+    "abbr": "ANT",
+    "from": 19.0,
+    "to": 1.0
+   },
+   "best_stop": {
+    "abbr": "HUL",
+    "time": 2.4
+   },
+   "stops": 30,
+   "sc": 1,
+   "vsc": 1,
+   "red": 1,
+   "rain": false,
+   "track_temp": [
+    51.1,
+    57.1
+   ],
+   "radios": 25
+  }
+ },
+ {
+  "file": "2026_spanish_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 14,
+  "event": "Spanish Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Spain",
+  "location": "Madrid",
+  "date": "2026-09-11 11:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 94.077,
+    "lap": 20
+   },
+   "rain": false,
+   "track_temp": [
+    46.7,
+    52.4
+   ],
+   "radios": 11
+  }
+ },
+ {
+  "file": "2026_spanish_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 14,
+  "event": "Spanish Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Spain",
+  "location": "Madrid",
+  "date": "2026-09-11 15:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 93.662,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    48.5,
+    53.1
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_spanish_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 14,
+  "event": "Spanish Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Spain",
+  "location": "Madrid",
+  "date": "2026-09-12 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "LEC",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 92.797,
+    "lap": 10
+   },
+   "rain": false,
+   "track_temp": [
+    42.7,
+    49.9
+   ],
+   "radios": 6
+  }
+ },
+ {
+  "file": "2026_spanish_grand_prix_q.json",
+  "year": 2026,
+  "round": 14,
+  "event": "Spanish Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Spain",
+  "location": "Madrid",
+  "date": "2026-09-12 14:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "ANT",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 91.824,
+    "lap": 18
+   },
+   "rain": false,
+   "track_temp": [
+    52.4,
+    55.0
+   ],
+   "radios": 17
+  }
+ },
+ {
+  "file": "2026_spanish_grand_prix_r.json",
+  "year": 2026,
+  "round": 14,
+  "event": "Spanish Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Spain",
+  "location": "Madrid",
+  "date": "2026-09-13 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 95.587,
+    "lap": 49
+   },
+   "mover": {
+    "abbr": "BEA",
+    "from": 22.0,
+    "to": 16.0
+   },
+   "best_stop": {
+    "abbr": "RUS",
+    "time": 2.2
+   },
+   "stops": 25,
+   "sc": 0,
+   "vsc": 1,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    49.6,
+    54.9
+   ],
+   "radios": 27
+  }
+ },
+ {
+  "file": "2026_azerbaijan_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 15,
+  "event": "Azerbaijan Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Azerbaijan",
+  "location": "Baku",
+  "date": "2026-09-24 08:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "VER",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 105.387,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    49.0,
+    51.3
+   ],
+   "radios": 11
+  }
+ },
+ {
+  "file": "2026_azerbaijan_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 15,
+  "event": "Azerbaijan Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Azerbaijan",
+  "location": "Baku",
+  "date": "2026-09-24 12:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 103.347,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    40.7,
+    49.1
+   ],
+   "radios": 14
+  }
+ },
+ {
+  "file": "2026_azerbaijan_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 15,
+  "event": "Azerbaijan Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Azerbaijan",
+  "location": "Baku",
+  "date": "2026-09-25 08:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "RUS",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 103.922,
+    "lap": 17
+   },
+   "rain": false,
+   "track_temp": [
+    39.6,
+    46.7
+   ],
+   "radios": 22
+  }
+ },
+ {
+  "file": "2026_azerbaijan_grand_prix_q.json",
+  "year": 2026,
+  "round": 15,
+  "event": "Azerbaijan Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Azerbaijan",
+  "location": "Baku",
+  "date": "2026-09-25 12:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "LEC",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 102.526,
+    "lap": 25
+   },
+   "rain": false,
+   "track_temp": [
+    34.5,
+    41.3
+   ],
+   "radios": 20
+  }
+ },
+ {
+  "file": "2026_azerbaijan_grand_prix_r.json",
+  "year": 2026,
+  "round": 15,
+  "event": "Azerbaijan Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Azerbaijan",
+  "location": "Baku",
+  "date": "2026-09-26 11:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "VER",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 104.916,
+    "lap": 49
+   },
+   "mover": {
+    "abbr": "ANT",
+    "from": 16.0,
+    "to": 5.0
+   },
+   "best_stop": {
+    "abbr": "RUS",
+    "time": 2.3
+   },
+   "stops": 36,
+   "sc": 2,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    38.7,
+    48.1
+   ],
+   "radios": 31
+  }
+ },
+ {
+  "file": "2026_bahrain_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 16,
+  "event": "Bahrain Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Bahrain",
+  "location": "Kuala Lumpur",
+  "date": "2026-10-02 04:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "RUS",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 97.52,
+    "lap": 9
+   },
+   "rain": false,
+   "track_temp": [
+    51.1,
+    58.1
+   ],
+   "radios": 7
+  }
+ },
+ {
+  "file": "2026_bahrain_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 16,
+  "event": "Bahrain Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Bahrain",
+  "location": "Kuala Lumpur",
+  "date": "2026-10-02 08:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "HAD",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 97.528,
+    "lap": 9
+   },
+   "rain": false,
+   "track_temp": [
+    51.5,
+    62.7
+   ],
+   "radios": 9
+  }
+ },
+ {
+  "file": "2026_bahrain_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 16,
+  "event": "Bahrain Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Bahrain",
+  "location": "Kuala Lumpur",
+  "date": "2026-10-03 04:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 96.302,
+    "lap": 8
+   },
+   "rain": false,
+   "track_temp": [
+    51.8,
+    59.1
+   ],
+   "radios": 4
+  }
+ },
+ {
+  "file": "2026_bahrain_grand_prix_q.json",
+  "year": 2026,
+  "round": 16,
+  "event": "Bahrain Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Bahrain",
+  "location": "Kuala Lumpur",
+  "date": "2026-10-03 08:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "HAM",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 95.13,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    52.3,
+    59.0
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_bahrain_grand_prix_r.json",
+  "year": 2026,
+  "round": 16,
+  "event": "Bahrain Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Bahrain",
+  "location": "Kuala Lumpur",
+  "date": "2026-10-04 07:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "ANT",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 98.22,
+    "lap": 55
+   },
+   "mover": {
+    "abbr": "LIN",
+    "from": 22.0,
+    "to": 10.0
+   },
+   "best_stop": {
+    "abbr": "COL",
+    "time": 2.1
+   },
+   "stops": 73,
+   "sc": 2,
+   "vsc": 1,
+   "red": 1,
+   "rain": true,
+   "track_temp": [
+    32.2,
+    45.9
+   ],
+   "radios": 42
+  }
+ },
+ {
+  "file": "2026_singapore_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 17,
+  "event": "Singapore Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Singapore",
+  "location": "Marina Bay",
+  "date": "2026-10-09 08:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "LEC",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 92.274,
+    "lap": 23
+   },
+   "rain": false,
+   "track_temp": [
+    47.2,
+    53.6
+   ],
+   "radios": 10
+  }
+ },
+ {
+  "file": "2026_singapore_grand_prix_q.json",
+  "year": 2026,
+  "round": 17,
+  "event": "Singapore Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Singapore",
+  "location": "Marina Bay",
+  "date": "2026-10-10 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 91.373,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    38.2,
+    42.4
+   ],
+   "radios": 12
+  }
+ },
+ {
+  "file": "2026_singapore_grand_prix_r.json",
+  "year": 2026,
+  "round": 17,
+  "event": "Singapore Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Singapore",
+  "location": "Marina Bay",
+  "date": "2026-10-11 12:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "LEC",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 95.202,
+    "lap": 41
+   },
+   "mover": {
+    "abbr": "HAD",
+    "from": 22.0,
+    "to": 10.0
+   },
+   "best_stop": {
+    "abbr": "STR",
+    "time": 2.1
+   },
+   "stops": 25,
+   "sc": 0,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    40.2,
+    45.3
+   ],
+   "radios": 32
+  }
+ },
+ {
+  "file": "2026_singapore_grand_prix_s.json",
+  "year": 2026,
+  "round": 17,
+  "event": "Singapore Grand Prix",
+  "session": "Sprint",
+  "code": "S",
+  "country": "Singapore",
+  "location": "Marina Bay",
+  "date": "2026-10-10 09:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "HAM",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 105.457,
+    "lap": 20
+   },
+   "mover": {
+    "abbr": "SAI",
+    "from": 22.0,
+    "to": 12.0
+   },
+   "best_stop": {
+    "abbr": "SAI",
+    "time": 5.4
+   },
+   "stops": 52,
+   "sc": 1,
+   "vsc": 0,
+   "red": 0,
+   "rain": true,
+   "track_temp": [
+    38.1,
+    50.4
+   ],
+   "radios": 20
+  }
+ },
+ {
+  "file": "2026_singapore_grand_prix_sq.json",
+  "year": 2026,
+  "round": 17,
+  "event": "Singapore Grand Prix",
+  "session": "Sprint Qualifying",
+  "code": "SQ",
+  "country": "Singapore",
+  "location": "Marina Bay",
+  "date": "2026-10-09 12:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "RUS",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 91.156,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    39.7,
+    45.3
+   ],
+   "radios": 14
+  }
+ },
+ {
+  "file": "2026_united_states_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 18,
+  "event": "United States Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "United States",
+  "location": "Austin",
+  "date": "2026-10-23 17:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "VER",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 96.052,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    38.8,
+    43.2
+   ],
+   "radios": 8
+  }
+ },
+ {
+  "file": "2026_united_states_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 18,
+  "event": "United States Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "United States",
+  "location": "Austin",
+  "date": "2026-10-23 21:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "ANT",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 95.291,
+    "lap": 10
+   },
+   "rain": false,
+   "track_temp": [
+    38.9,
+    43.2
+   ],
+   "radios": 12
+  }
+ },
+ {
+  "file": "2026_united_states_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 18,
+  "event": "United States Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "United States",
+  "location": "Austin",
+  "date": "2026-10-24 17:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "VER",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 94.893,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    36.3,
+    42.8
+   ],
+   "radios": 19
+  }
+ },
+ {
+  "file": "2026_united_states_grand_prix_q.json",
+  "year": 2026,
+  "round": 18,
+  "event": "United States Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "United States",
+  "location": "Austin",
+  "date": "2026-10-24 21:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 94.035,
+    "lap": 14
+   },
+   "rain": false,
+   "track_temp": [
+    36.5,
+    40.7
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_united_states_grand_prix_r.json",
+  "year": 2026,
+  "round": 18,
+  "event": "United States Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "United States",
+  "location": "Austin",
+  "date": "2026-10-25 20:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "LEC",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 97.976,
+    "lap": 42
+   },
+   "mover": {
+    "abbr": "BOR",
+    "from": 21.0,
+    "to": 13.0
+   },
+   "best_stop": {
+    "abbr": "PIA",
+    "time": 2.1
+   },
+   "stops": 32,
+   "sc": 0,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    34.1,
+    39.3
+   ],
+   "radios": 36
+  }
+ },
+ {
+  "file": "2026_mexico_city_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 19,
+  "event": "Mexico City Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Mexico",
+  "location": "Mexico City",
+  "date": "2026-10-30 18:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "ANT",
+    "VES"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 78.128,
+    "lap": 12
+   },
+   "rain": false,
+   "track_temp": [
+    39.0,
+    45.9
+   ],
+   "radios": 17
+  }
+ },
+ {
+  "file": "2026_mexico_city_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 19,
+  "event": "Mexico City Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Mexico",
+  "location": "Mexico City",
+  "date": "2026-10-30 22:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "LEC",
+    "NOR",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "LEC",
+    "time": 77.827,
+    "lap": 17
+   },
+   "rain": false,
+   "track_temp": [
+    31.3,
+    38.8
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_mexico_city_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 19,
+  "event": "Mexico City Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Mexico",
+  "location": "Mexico City",
+  "date": "2026-10-31 17:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "ANT",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 77.6,
+    "lap": 23
+   },
+   "rain": false,
+   "track_temp": [
+    43.8,
+    48.8
+   ],
+   "radios": 11
+  }
+ },
+ {
+  "file": "2026_mexico_city_grand_prix_q.json",
+  "year": 2026,
+  "round": 19,
+  "event": "Mexico City Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Mexico",
+  "location": "Mexico City",
+  "date": "2026-10-31 21:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "HAM",
+    "RUS",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 76.514,
+    "lap": 19
+   },
+   "rain": false,
+   "track_temp": [
+    37.4,
+    49.0
+   ],
+   "radios": 15
+  }
+ },
+ {
+  "file": "2026_mexico_city_grand_prix_r.json",
+  "year": 2026,
+  "round": 19,
+  "event": "Mexico City Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Mexico",
+  "location": "Mexico City",
+  "date": "2026-11-01 20:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "HAM",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "HAM",
+    "time": 79.268,
+    "lap": 50
+   },
+   "mover": {
+    "abbr": "LAW",
+    "from": 22.0,
+    "to": 7.0
+   },
+   "best_stop": {
+    "abbr": "ALB",
+    "time": 2.2
+   },
+   "stops": 55,
+   "sc": 2,
+   "vsc": 1,
+   "red": 1,
+   "rain": false,
+   "track_temp": [
+    36.0,
+    51.0
+   ],
+   "radios": 28
+  }
+ },
+ {
+  "file": "2026_s_o_paulo_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 20,
+  "event": "S\u00e3o Paulo Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Brazil",
+  "location": "S\u00e3o Paulo",
+  "date": "2026-11-06 15:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "ANT",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 71.717,
+    "lap": 16
+   },
+   "rain": false,
+   "track_temp": [
+    38.5,
+    53.7
+   ],
+   "radios": 14
+  }
+ },
+ {
+  "file": "2026_s_o_paulo_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 20,
+  "event": "S\u00e3o Paulo Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Brazil",
+  "location": "S\u00e3o Paulo",
+  "date": "2026-11-06 19:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "NOR",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 70.763,
+    "lap": 13
+   },
+   "rain": false,
+   "track_temp": [
+    29.6,
+    42.3
+   ],
+   "radios": 12
+  }
+ },
+ {
+  "file": "2026_s_o_paulo_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 20,
+  "event": "S\u00e3o Paulo Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Brazil",
+  "location": "S\u00e3o Paulo",
+  "date": "2026-11-07 14:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 71.622,
+    "lap": 13
+   },
+   "rain": false,
+   "track_temp": [
+    44.7,
+    58.1
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_s_o_paulo_grand_prix_q.json",
+  "year": 2026,
+  "round": 20,
+  "event": "S\u00e3o Paulo Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Brazil",
+  "location": "S\u00e3o Paulo",
+  "date": "2026-11-07 18:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "RUS",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 86.745,
+    "lap": 18
+   },
+   "rain": true,
+   "track_temp": [
+    25.6,
+    41.6
+   ],
+   "radios": 36
+  }
+ },
+ {
+  "file": "2026_s_o_paulo_grand_prix_r.json",
+  "year": 2026,
+  "round": 20,
+  "event": "S\u00e3o Paulo Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Brazil",
+  "location": "S\u00e3o Paulo",
+  "date": "2026-11-08 17:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "VER",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 72.689,
+    "lap": 55
+   },
+   "mover": {
+    "abbr": "VER",
+    "from": 21.0,
+    "to": 2.0
+   },
+   "best_stop": {
+    "abbr": "BOR",
+    "time": 2.1
+   },
+   "stops": 58,
+   "sc": 0,
+   "vsc": 0,
+   "red": 0,
+   "rain": true,
+   "track_temp": [
+    20.0,
+    43.6
+   ],
+   "radios": 30
+  }
+ },
+ {
+  "file": "2026_las_vegas_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 21,
+  "event": "Las Vegas Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "United States",
+  "location": "Las Vegas",
+  "date": "2026-11-20 04:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "GAS",
+    "LEC"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 107.272,
+    "lap": 20
+   },
+   "rain": false,
+   "track_temp": [
+    12.3,
+    13.9
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_las_vegas_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 21,
+  "event": "Las Vegas Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "United States",
+  "location": "Las Vegas",
+  "date": "2026-11-21 00:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 94.041,
+    "lap": 28
+   },
+   "rain": false,
+   "track_temp": [
+    16.5,
+    18.2
+   ],
+   "radios": 11
+  }
+ },
+ {
+  "file": "2026_las_vegas_grand_prix_q.json",
+  "year": 2026,
+  "round": 21,
+  "event": "Las Vegas Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "United States",
+  "location": "Las Vegas",
+  "date": "2026-11-21 04:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "VER",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 93.893,
+    "lap": 25
+   },
+   "rain": false,
+   "track_temp": [
+    14.7,
+    16.1
+   ],
+   "radios": 18
+  }
+ },
+ {
+  "file": "2026_las_vegas_grand_prix_r.json",
+  "year": 2026,
+  "round": 21,
+  "event": "Las Vegas Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "United States",
+  "location": "Las Vegas",
+  "date": "2026-11-22 04:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "NOR",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "LAW",
+    "time": 95.591,
+    "lap": 50
+   },
+   "mover": {
+    "abbr": "PIA",
+    "from": 17.0,
+    "to": 3.0
+   },
+   "best_stop": {
+    "abbr": "ALO",
+    "time": 2.2
+   },
+   "stops": 22,
+   "sc": 1,
+   "vsc": 0,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    13.1,
+    16.3
+   ],
+   "radios": 21
+  }
+ },
+ {
+  "file": "2026_qatar_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 22,
+  "event": "Qatar Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "Qatar",
+  "location": "Lusail",
+  "date": "2026-11-27 13:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "HAD"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 83.217,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    30.0,
+    32.8
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_qatar_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 22,
+  "event": "Qatar Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "Qatar",
+  "location": "Lusail",
+  "date": "2026-11-27 17:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 83.077,
+    "lap": 6
+   },
+   "rain": false,
+   "track_temp": [
+    26.7,
+    28.2
+   ],
+   "radios": 11
+  }
+ },
+ {
+  "file": "2026_qatar_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 22,
+  "event": "Qatar Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "Qatar",
+  "location": "Lusail",
+  "date": "2026-11-28 14:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "VER"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 82.4,
+    "lap": 8
+   },
+   "rain": false,
+   "track_temp": [
+    28.9,
+    30.1
+   ],
+   "radios": 11
+  }
+ },
+ {
+  "file": "2026_qatar_grand_prix_q.json",
+  "year": 2026,
+  "round": 22,
+  "event": "Qatar Grand Prix",
+  "session": "Qualifying",
+  "code": "Q",
+  "country": "Qatar",
+  "location": "Lusail",
+  "date": "2026-11-28 18:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "RUS",
+    "ANT",
+    "NOR"
+   ],
+   "fastest": {
+    "abbr": "RUS",
+    "time": 81.695,
+    "lap": 8
+   },
+   "rain": false,
+   "track_temp": [
+    25.9,
+    26.8
+   ],
+   "radios": 13
+  }
+ },
+ {
+  "file": "2026_qatar_grand_prix_r.json",
+  "year": 2026,
+  "round": 22,
+  "event": "Qatar Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "Qatar",
+  "location": "Lusail",
+  "date": "2026-11-29 16:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "ANT",
+    "RUS",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "ANT",
+    "time": 85.407,
+    "lap": 37
+   },
+   "mover": {
+    "abbr": "PER",
+    "from": 22.0,
+    "to": 18.0
+   },
+   "best_stop": {
+    "abbr": "BOR",
+    "time": 2.1
+   },
+   "stops": 41,
+   "sc": 0,
+   "vsc": 1,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    28.0,
+    29.8
+   ],
+   "radios": 24
+  }
+ },
+ {
+  "file": "2026_abu_dhabi_grand_prix_fp1.json",
+  "year": 2026,
+  "round": 23,
+  "event": "Abu Dhabi Grand Prix",
+  "session": "Practice 1",
+  "code": "FP1",
+  "country": "United Arab Emirates",
+  "location": "Yas Marina",
+  "date": "2026-12-04 09:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "LEC",
+    "HAM"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 86.381,
+    "lap": 11
+   },
+   "rain": false,
+   "track_temp": [
+    36.4,
+    38.8
+   ],
+   "radios": 10
+  }
+ },
+ {
+  "file": "2026_abu_dhabi_grand_prix_fp2.json",
+  "year": 2026,
+  "round": 23,
+  "event": "Abu Dhabi Grand Prix",
+  "session": "Practice 2",
+  "code": "FP2",
+  "country": "United Arab Emirates",
+  "location": "Yas Marina",
+  "date": "2026-12-04 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "VER",
+    "RUS"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 85.178,
+    "lap": 9
+   },
+   "rain": true,
+   "track_temp": [
+    29.0,
+    31.9
+   ],
+   "radios": 10
+  }
+ },
+ {
+  "file": "2026_abu_dhabi_grand_prix_fp3.json",
+  "year": 2026,
+  "round": 23,
+  "event": "Abu Dhabi Grand Prix",
+  "session": "Practice 3",
+  "code": "FP3",
+  "country": "United Arab Emirates",
+  "location": "Yas Marina",
+  "date": "2026-12-05 10:30:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "NOR",
+    "RUS",
+    "PIA"
+   ],
+   "fastest": {
+    "abbr": "NOR",
+    "time": 84.902,
+    "lap": 10
+   },
+   "rain": false,
+   "track_temp": [
+    32.5,
+    37.8
+   ],
+   "radios": 0
+  }
+ },
+ {
+  "file": "2026_abu_dhabi_grand_prix_r.json",
+  "year": 2026,
+  "round": 23,
+  "event": "Abu Dhabi Grand Prix",
+  "session": "Race",
+  "code": "R",
+  "country": "United Arab Emirates",
+  "location": "Yas Marina",
+  "date": "2026-12-06 13:00:00",
+  "version": 2,
+  "summary": {
+   "top3": [
+    "VER",
+    "PIA",
+    "ANT"
+   ],
+   "fastest": {
+    "abbr": "VER",
+    "time": 87.335,
+    "lap": 36
+   },
+   "mover": {
+    "abbr": "BEA",
+    "from": 14.0,
+    "to": 10.0
+   },
+   "best_stop": {
+    "abbr": "ALB",
+    "time": 2.0
+   },
+   "stops": 36,
+   "sc": 0,
+   "vsc": 2,
+   "red": 0,
+   "rain": false,
+   "track_temp": [
+    28.3,
+    32.8
+   ],
+   "radios": 26
+  }
+ }
+]
