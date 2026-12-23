@@ -87,6 +87,6 @@ MIT License.
 - [Twin Garage](https://github.com/Skypold/f1-twin-garage) · 3D garage for an F1 2026 digital twin
 - [Ride Height vs Plank Wear](https://github.com/Skypold/f1-ride-height-plank) · ground effect, ride height and plank wear model
 - [PU Thermal Efficiency](https://github.com/Skypold/f1-pu-thermal-efficiency) · what one point of ICE efficiency is worth
-- [Pit Wall Télémétrie](https://github.com/Skypold/pitwall-releases) · simracing telemetry app for AC EVO, F1 25 and Forza Horizon 6
+- [Le Muret](https://github.com/Skypold/le-muret-releases) · simracing telemetry and strategy app (formerly Pit Wall Télémétrie) for AC EVO, F1 25, Forza Horizon 6 and F1 Manager 2024
 
 **Author:** Paul-Émile Ducatel, industrial engineer (EILCO), working towards race strategy and performance engineering in Formula 1.
